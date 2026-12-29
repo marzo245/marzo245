@@ -5,11 +5,11 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=AI+%26+Automation+Engineer;Systems+%26+Software+Engineer;Workflow+%26+Systems+Integration;Cloudflare+Workers+%7C+AWS+%7C+Azure;Full-Stack+%7C+Spring+Boot+%7C+Next.js" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=1D9E75&center=true&vCenter=true&width=640&lines=Systems+%26+Software+Engineer;Workflow+%26+Systems+Integration;Cloudflare+Workers+%7C+AWS+%7C+Azure;Full-Stack+%7C+Spring+Boot+%7C+Next.js" alt="Typing SVG"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diegochicuazuque)
 [![GitHub](https://img.shields.io/badge/@marzo245-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marzo245)
-[![Profile Views](https://komarev.com/ghpvc/?username=marzo245&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS)](https://github.com/marzo245)
+[![Profile Views](https://komarev.com/ghpvc/?username=marzo245&style=for-the-badge&color=1D9E75&label=PROFILE+VIEWS)](https://github.com/marzo245)
 
 </div>
 
@@ -122,11 +122,11 @@ Busca los fragmentos relevantes de un texto y responde con base en ellos.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=marzo245&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="62%"/>
+<img src="https://streak-stats.demolab.com?user=marzo245&theme=tokyonight&hide_border=true&background=0a0e12&ring=2fc596&fire=2fc596&currStreakLabel=2fc596&date_format=M%20j%5B%2C%20Y%5D" width="62%"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=marzo245&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=marzo245&theme=tokyo-night&hide_border=true&area=true&bg_color=0a0e12&color=93a19f&line=2fc596&point=eef3f1&area_color=1D9E75" width="95%"/>
 
 </div>
 
