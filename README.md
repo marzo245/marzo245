@@ -1,6 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/portada-dark.svg">
-  <img src="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/portada-light.svg" width="100%" alt="Diego Chicuazuque. AI & Automation Engineer. Agentes de IA que hacen trabajo real, con una persona que siempre confirma.">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/grafo-quieto-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/grafo-quieto-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/grafo-dark.svg">
+  <img src="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/grafo-light.svg" width="100%" alt="Diego Chicuazuque, AI &amp; Automation Engineer. Puntos dispersos se conectan como los vectores de un modelo de IA hasta formar la palabra Diego.">
 </picture>
 
 <div align="center">
