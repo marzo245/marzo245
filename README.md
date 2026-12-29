@@ -38,10 +38,14 @@ Trabajo en **Enel Colombia** como Systems Engineer (IA y automatización). Const
 Guito vive en noKeadOS, la aplicación donde se gestionan errores y novedades de la operación. Le escribes algo como «pasa estos casos a en progreso» y te muestra exactamente qué va a cambiar antes de tocar la base de datos.
 
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/guito-movil-dark.svg">
-  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/guito-movil-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/guito-dark.svg">
-  <img src="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/guito-light.svg" width="100%" alt="Cómo trabaja Guito: escribes en el chat, el servidor busca los casos en PostgreSQL, el modelo responde un JSON con una acción, tú revisas y confirmas, y el servidor guarda el cambio.">
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/guito-chat-movil-quieto-dark.svg">
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/guito-chat-movil-quieto-light.svg">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/guito-chat-movil-dark.svg">
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/guito-chat-movil-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/guito-chat-quieto-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/guito-chat-quieto-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/guito-chat-dark.svg">
+  <img src="https://raw.githubusercontent.com/marzo245/marzo245/main/assets/guito-chat-light.svg" width="100%" alt="Cómo trabaja Guito: escribes en el chat, el modelo responde un JSON con la acción, el servidor busca los casos y arma la propuesta, tú revisas y confirmas, y el servidor guarda el cambio y su historial.">
 </picture>
 
 El modelo nunca toca la base de datos: responde un JSON con una acción y el servidor la ejecuta. Groq atiende el texto y Gemini entra cuando hay capturas de pantalla.
