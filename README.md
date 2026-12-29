@@ -21,16 +21,15 @@
 
 Trabajo en **Enel Colombia** como Systems Engineer (IA y automatización). Construyo asistentes de IA, automatizo procesos sobre Salesforce y SAP, y desarrollo las aplicaciones web y móviles que usan los equipos de operación.
 
-```yaml
-name:      Diego Chicuazuque
-location:  Bogotá, Colombia
-education:
-  - Ing. de Sistemas / Software — Escuela Colombiana de Ingeniería Julio Garavito
-  - Técnico en Diseño e Integración de Automatismos Mecatrónicos
-role:      Systems Engineer (IA y automatización) @ Enel Colombia
-focus:     Agentes LLM · Automatización · Arquitectura limpia
-languages: Español nativo · Inglés B2
-```
+📍 **Bogotá, Colombia**
+
+🎓 **Ingeniería de Sistemas**, Escuela Colombiana de Ingeniería Julio Garavito
+
+⚙️ **Técnico en Automatismos Mecatrónicos**, diseño e integración
+
+🧠 **Me enfoco en** agentes con LLM, automatización y arquitectura limpia
+
+💬 **Español** nativo e **inglés** B2
 
 <br clear="both"/>
 
